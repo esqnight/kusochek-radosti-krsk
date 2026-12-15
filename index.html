@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кусочек радости • Бенто и&nbsp;торты на&nbsp;заказ в&nbsp;Красноярске</title>
+<meta name="description" content="Выберите торт, начинку и вес, рассчитайте стоимость и уточните дату в кондитерской «Кусочек радости». Красноярск, ул. 9 Мая, 46.">
+<meta name="theme-color" content="#140E0C">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" as="image" href="assets/images/hero-cake.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="order.js"></script>
+<script defer src="site.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script defer src="motion.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.4 3H4a2 2 0 0 0-2 2.2 19.3 19.3 0 0 0 16.8 16.7A2 2 0 0 0 21 20v-3.4a2 2 0 0 0-1.6-2l-3.5-.8a2 2 0 0 0-1.9.6l-1.6 1.5a16.2 16.2 0 0 1-5-5L9 9.3A2 2 0 0 0 9.5 7L8.7 4a1.5 1.5 0 0 0-1.3-1Z"/></symbol><symbol id="i-cake" viewBox="0 0 24 24"><path d="M2 21h20M4 21V11a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10M4 14q2 3 4 0t4 0 4 0 4 0M12 9V6M12 1q-3 3 0 4 3-1 0-4Z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 6v6l4 2"/></symbol><symbol id="i-people" viewBox="0 0 24 24"><path d="M16 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM17 3.4a4 4 0 0 1 0 7.3M18 14a5 5 0 0 1 4 5v2"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12.5C-2 6 6 0 10 4.5l2 2 2-2C18 0 26 6 20.4 12.5Z"/></symbol><symbol id="i-gift" viewBox="0 0 24 24"><path d="M2 9h20v4H2ZM4 13v8h16v-8M12 9v12M12 9c-9 0-8-7-5-7 4 0 5 7 5 7Zm0 0c9 0 8-7 5-7-4 0-5 7-5 7Z"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M3 5h18v16H3ZM7 3v4m10-4v4M3 11h18M7 15h2m4 0h3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol><symbol viewBox="0 0 24 24" id="i-vk"><path fill="currentColor" stroke="none" d="M12.93 19.42C4.73 19.42.05 13.79 0 4.42h4.1c.04 6.88 3.07 9.79 5.47 10.39V4.42h3.86v5.93c2.37-.26 4.86-2.96 5.7-5.93H23c-.65 3.66-3.35 6.36-5.27 7.47 1.92.9 5 3.25 6.27 7.53h-4.25c-.92-2.85-3.2-5.05-6.32-5.35v5.35Z"/></symbol></svg>
+<a class="skip" href="#builder">Перейти к&nbsp;конструктору</a>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><svg viewBox="0 0 52 52" fill="none" stroke="#E3A05D" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" xmlns="http://www.w3.org/2000/svg"><path d="M4 26 32 13c6 .2 13 5 15 12v15L4 46Zm0 0 43-1M4 33l43-2M4 40l43-4M7 26v3c0 3 4 3 4 0v-3m18 0v5c0 4 5 4 5 0v-5"/><circle cx="27" cy="12" r="5.5" fill="#1E1512"/><path d="M27 8q1-6 8-6M13 10v6m-3-3h6m25-6v4m-2-2h4"/></svg><span>Кусочек радости<small>Красноярск</small></span></a>
+<nav id="menu" aria-label="Разделы сайта">
+<a href="#builder">Конструктор</a><a href="#flavors">16&nbsp;начинок</a><a href="#showcase">Бенто и&nbsp;торты</a><a href="#corporate">Корпоративные заказы</a><a href="#contacts">Контакты</a>
+<a class="menu-phone" href="tel:+79913736223"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"/></svg> +7 (991) 373-62-23</a>
+</nav>
+<a href="tel:+79913736223" class="tel" aria-label="Позвонить в кондитерскую"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"/></svg><span>+7 (991) 373-62-23</span></a>
+<a href="#builder" class="btn gold small magnet">Собрать заказ <svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></a>
+<button class="menu-toggle" aria-label="Меню" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<main>
+<section id="home" class="hero">
+<div class="stage">
+<div class="gallery">
+<img class="slide active" src="assets/images/hero-cake.jpg" fetchpriority="high" alt="Шоколадный торт с малиной, ежевикой и вишней" width="1672" height="941">
+<img class="slide" src="assets/images/strawberry.jpg" alt="Ванильный бисквит со сливками и клубникой" width="1672" height="941" fetchpriority="low">
+<img class="slide" src="assets/images/wedding.jpg" alt="Двухъярусный торт с белыми цветами" width="1672" height="941" fetchpriority="low">
+</div>
+</div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="lead">
+<div class="badge"><svg class="icon i-pin" aria-hidden="true"><use href="#i-pin"/></svg> <span>Красноярск</span><i></i><span>ул. 9&nbsp;Мая, д. 46</span><i></i><span>Рейтинг ВК&nbsp;4,8 ★</span></div>
+<h1>Бенто и&nbsp;классические<br> торты на&nbsp;заказ <span>от&nbsp;1&nbsp;дня</span><br> в&nbsp;Красноярске</h1>
+<p>Испекли более 3&nbsp;500&nbsp;тортов за&nbsp;год. Готовые торты в&nbsp;наличии ежедневно, 16&nbsp;начинок для праздничных тортов и&nbsp;6&nbsp;вкусов для бенто. Укомплектовываем каждый бенто свечкой, ложечкой и&nbsp;праздничным пакетом.</p>
+<div class="facts">
+<div><svg class="icon i-cake" aria-hidden="true"><use href="#i-cake"/></svg><span><b><span data-count="3500">3&nbsp;500</span>+ тортов</b>испекли за&nbsp;год</span></div>
+<div><svg class="icon i-clock" aria-hidden="true"><use href="#i-clock"/></svg><span><b>От&nbsp;1&nbsp;дня</b>изготовление на&nbsp;заказ</span></div>
+<div><svg class="icon i-people" aria-hidden="true"><use href="#i-people"/></svg><span><b><span data-count="15500">15&nbsp;500</span>+</b>подписчиков в&nbsp;ВК</span></div>
+</div>
+<div class="actions">
+<a href="#builder" class="btn gold magnet">Рассчитать торт в&nbsp;конструкторе <svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="https://vk.me/kusochek_radosti_krsk" target="_blank" rel="noopener" class="btn glass magnet"><svg class="icon i-vk" aria-hidden="true"><use href="#i-vk"/></svg> Заказать в&nbsp;ВК</a>
+</div>
+</div>
+<div class="pager" role="group" aria-label="Фотографии тортов">
+<div class="progress"><span id="current">01</span><span class="track"></span>03</div>
+<button class="round prev" aria-label="Предыдущий торт"><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+<button class="round next" aria-label="Следующий торт"><svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+</div>
+</div>
+</section>
+<section class="cream section" id="builder">
+<div class="wrap">
+<div class="heading"><h2>Конструктор торта</h2>
+<div class="steps"><a href="#format"><b>01</b> Формат</a><i></i><a href="#filling"><b>02</b> Начинка</a><i></i><a href="#extras"><b>03</b> Дополнения</a></div>
+</div>
+<div class="builder-grid">
+<div class="options">
+<fieldset id="format"><legend>Выберите формат</legend>
+<div class="formats" id="formats"></div>
+<div class="weight" hidden>
+<label for="weight">Вес торта <output id="kg" for="weight">2,5&nbsp;кг</output></label>
+<input type="range" min="2.5" max="10" value="2.5" step="0.1" id="weight">
+<div><span>2,5&nbsp;кг</span><span>10&nbsp;кг</span></div>
+<p id="guests"></p></div>
+</fieldset>
+<fieldset id="filling"><legend>Какая начинка?</legend>
+<div class="fill-bar"><span id="taste-count"></span><a href="#flavors" id="compare">Посмотреть разрезы <svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+<div id="choices"></div>
+<div id="composition"></div>
+</fieldset>
+<fieldset id="extras"><legend>Добавить к&nbsp;заказу</legend>
+<div id="additional">
+<label>Капкейки <select id="cupcakes" aria-label="Количество капкейков"><option value="0">Без капкейков</option><option value="6">6&nbsp;шт.</option><option value="9">9&nbsp;шт.</option><option value="12">12&nbsp;шт.</option></select></label>
+<label>Трайфлы в&nbsp;стаканчиках <input type="number" id="trifles" value="0" min="0" max="999" step="1" inputmode="numeric" aria-label="Количество трайфлов"></label>
+<label>Сладкие трубочки <input type="number" id="rolls" value="0" min="0" max="999" step="1" inputmode="numeric" aria-label="Количество трубочек"></label>
+<label>Фотопечать на&nbsp;сахарной бумаге <input id="print" type="checkbox"></label>
+</div>
+<p class="hint">Десерты считаем от&nbsp;220&nbsp;₽ за&nbsp;штуку. Цену фотопечати и&nbsp;доставки уточним в&nbsp;переписке.</p>
+</fieldset>
+</div>
+<aside class="summary dark" id="summary">
+<div class="order-pic"><img id="selection" src="assets/images/bento.jpg" alt="Бенто в коробочке"></div>
+<div class="summary-body"><h3>Ваш заказ <svg class="icon i-bag" aria-hidden="true"><use href="#i-bag"/></svg></h3>
+<div id="receipt"></div>
+<div class="total"><span>Итого</span><output id="amount" aria-live="polite"></output></div>
+<button class="btn gold" id="send"><svg class="icon i-vk" aria-hidden="true"><use href="#i-vk"/></svg> Отправить сборку в&nbsp;ВК</button>
+<p class="hint">Покажем готовый текст заказа. Останется вставить его в&nbsp;сообщения сообщества.</p></div>
+</aside>
+<a class="mini-order" href="#summary" hidden><span id="mini-total"></span>К&nbsp;заказу <svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+</div>
+</div>
+</section>
+<section id="flavors" class="cream section">
+<div class="wrap">
+<div class="heading"><h2>Карта вкусов</h2><div class="switch" role="group" aria-label="Виды начинок">
+<button aria-pressed="true" data-group="cake">Начинки для тортов <span>(16)</span></button><button aria-pressed="false" data-group="bento">Начинки для бенто <span>(6)</span></button></div></div>
+<div class="tastes"></div>
+<button class="more btn outline">Показать все начинки <svg class="icon i-chevron" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+<p class="hint">Разрезы на&nbsp;иллюстрациях показывают сочетания слоёв. Если у&nbsp;вас есть аллергия, уточните состав у&nbsp;кондитера до&nbsp;заказа.</p>
+</div>
+</section>
+<section class="section dark" id="showcase">
+<div class="wrap"><div class="heading"><h2>Бенто и&nbsp;торты для ваших праздников</h2><a href="https://vk.me/kusochek_radosti_krsk" target="_blank" rel="noopener" class="link">Обсудить оформление <svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+<div class="show-grid">
+<a class="tile" href="#builder" data-format="0">
+<img loading="lazy" src="assets/images/set.jpg" alt="Бенто с надписью в подарочной коробке">
+<div><small>1&nbsp;600 – 1&nbsp;800&nbsp;₽</small><h3>Бенто в&nbsp;наличии и&nbsp;на&nbsp;заказ</h3><p>Свечка, ложечка и&nbsp;праздничный пакет уже внутри.</p></div><span class="round"><svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+<a class="tile" href="#builder" data-format="2">
+<img loading="lazy" src="assets/images/birthday.jpg" alt="Нежно-розовый торт с зайчиком на первый день рождения">
+<div><small>От&nbsp;4&nbsp;200&nbsp;₽</small><h3>Праздничные и&nbsp;детские торты</h3><p>С&nbsp;любимым рисунком, фигуркой или фотопечатью.</p></div><span class="round"><svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+<a class="tile" id="corporate" href="https://vk.me/kusochek_radosti_krsk" target="_blank" rel="noopener">
+<img loading="lazy" src="assets/images/mini.jpg" alt="Набор мини-тортов в одной коробке">
+<div><small>До&nbsp;108&nbsp;бенто в&nbsp;одном заказе</small><h3>Корпоративные заказы</h3><p>Нанесём логотип, подберём цвета и&nbsp;обсудим любой тираж.</p></div><span class="round"><svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+<a class="tile" href="#extras">
+<img loading="lazy" src="assets/images/trifles.jpg" alt="Порционные трайфлы со свежими ягодами">
+<div><small>От&nbsp;220&nbsp;₽/шт.</small><h3>Капкейки, трайфлы и&nbsp;трубочки</h3><p>К&nbsp;сладкому столу или в&nbsp;дополнение к&nbsp;торту.</p></div><span class="round"><svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></span></a>
+</div>
+</div></section>
+<section class="section cream" id="bakery">
+<div class="wrap bakery-grid">
+<div class="collage"><img loading="lazy" src="assets/images/daisies.jpg" alt="Торт с ромашками из крема"><img loading="lazy" src="assets/images/cupcakes.jpg" alt="Капкейки с шоколадом и сливочным кремом"></div>
+<div><h2>Кондитерская на&nbsp;9&nbsp;Мая, 46</h2>
+<div class="standard"><svg class="icon i-cake" aria-hidden="true"><use href="#i-cake"/></svg><div><h3>Больше 3&nbsp;500&nbsp;тортов за&nbsp;год</h3><p>От&nbsp;маленьких бенто до&nbsp;многоярусных тортов. По&nbsp;отзывам гостей во&nbsp;ВКонтакте у&nbsp;нас 4,8 из&nbsp;5.</p></div></div>
+<div class="standard"><svg class="icon i-clock" aria-hidden="true"><use href="#i-clock"/></svg><div><h3>Свежая витрина с&nbsp;08:00</h3><p>Каждое утро выставляем готовые торты и&nbsp;бенто. Можно зайти за&nbsp;подарком по&nbsp;пути в&nbsp;гости.</p></div></div>
+<div class="standard"><svg class="icon i-heart" aria-hidden="true"><use href="#i-heart"/></svg><div><h3>Сливки и&nbsp;настоящий шоколад</h3><p>Взбиваем натуральные сливки, а&nbsp;для ганаша растапливаем бельгийский шоколад без заменителей.</p></div></div>
+<div class="standard"><svg class="icon i-gift" aria-hidden="true"><use href="#i-gift"/></svg><div><h3>Всё, чтобы загадать желание</h3><p>К&nbsp;бенто положим свечку и&nbsp;ложечку, коробочку уберём в&nbsp;праздничный пакет.</p></div></div>
+</div></div></section>
+<section class="section cream" id="how">
+<div class="wrap"><h2>Как оформить заказ</h2>
+<ol class="timeline">
+<li><b>01</b><h3>Соберите торт</h3><p>Выберите формат, вес и&nbsp;начинку. Конструктор сразу покажет стоимость.</p></li>
+<li><b>02</b><h3>Пришлите пожелания</h3><p>Напишите в&nbsp;ВК&nbsp;дату, текст надписи или пришлите картинку. Согласуем детали и&nbsp;цену.</p></li>
+<li><b>03</b><h3>Мы&nbsp;испечём торт</h3><p>Накануне праздника соберём торт в&nbsp;нашем цеху и&nbsp;дадим коржам пропитаться.</p></li>
+<li><b>04</b><h3>Заберите заказ</h3><p>Ждём вас на&nbsp;ул. 9&nbsp;Мая, 46. Также можем бережно доставить торт по&nbsp;Красноярску.</p></li>
+</ol></div></section>
+<section class="section cream" id="faq">
+<div class="wrap two"><div><h2>Частые вопросы</h2><a href="https://vk.me/kusochek_radosti_krsk" target="_blank" rel="noopener" class="link">Задать свой вопрос <svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+<div class="questions">
+<details name="faq"><summary>Что входит в&nbsp;комплект к&nbsp;бенто-торту? <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Уложим бенто в&nbsp;коробочку, добавим свечку, ложечку и&nbsp;праздничный пакет. За&nbsp;комплект доплачивать не&nbsp;нужно.</p></details>
+<details name="faq"><summary>Есть ли&nbsp;готовые торты прямо сейчас? <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Каждый день с&nbsp;08:00 у&nbsp;нас есть готовые торты и&nbsp;бенто. Ассортимент меняется в&nbsp;течение дня. Позвоните или напишите нам в&nbsp;ВК, и&nbsp;мы&nbsp;покажем, что осталось на&nbsp;витрине.</p></details>
+<details name="faq"><summary>За&nbsp;сколько дней заказать торт от&nbsp;2,5&nbsp;кг? <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Лучше написать за&nbsp;4–5&nbsp;дней. Если нужен сложный декор или несколько ярусов, свяжитесь с&nbsp;нами раньше. Для срочного заказа проверим загрузку цеха на&nbsp;вашу дату.</p></details>
+<details name="faq"><summary>Как заказать партию с&nbsp;логотипом? <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Пришлите логотип, дату и&nbsp;количество порций в&nbsp;сообщения ВК. Подберём размер печати, обсудим упаковку и&nbsp;рассчитаем тираж. Наш самый большой заказ — 108&nbsp;бенто за&nbsp;раз.</p></details>
+<details name="faq"><summary>Как работает доставка по&nbsp;Красноярску? <svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Напишите адрес и&nbsp;удобное время. До&nbsp;подтверждения заказа сообщим стоимость доставки. Если хотите забрать торт сами, ждём на&nbsp;ул. 9&nbsp;Мая, 46.</p></details>
+</div>
+</div></section>
+<section class="section dark" id="contacts">
+<div class="wrap two">
+<div><h2>Ждём вас в&nbsp;Красноярске</h2>
+<a class="address" href="https://yandex.ru/maps/62/krasnoyarsk/?text=Красноярск%2C%209%20Мая%2C%2046" target="_blank" rel="noopener"><svg class="icon i-pin" aria-hidden="true"><use href="#i-pin"/></svg> г. Красноярск, ул. 9&nbsp;Мая, д. 46 <svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></a>
+<p><svg class="icon i-clock" aria-hidden="true"><use href="#i-clock"/></svg> Ежедневно с&nbsp;08:00</p>
+<a class="contact-phone" href="tel:+79913736223">+7 (991) 373-62-23</a>
+<a href="https://vk.me/kusochek_radosti_krsk" target="_blank" rel="noopener" class="btn glass"><svg class="icon i-vk" aria-hidden="true"><use href="#i-vk"/></svg> Написать в&nbsp;ВК</a>
+<a href="https://vk.ru/kusochek_radosti_krsk" target="_blank" rel="noopener" class="followers">15&nbsp;500+ подписчиков</a></div>
+<form id="date-form"><h3>Свободна ли&nbsp;ваша дата?</h3>
+<p>Выберите день, а&nbsp;мы&nbsp;проверим расписание цеха и&nbsp;ответим в&nbsp;ВК.</p>
+<label for="date">Дата праздника</label><input id="date" type="date" required>
+<label class="include"><input type="checkbox" id="attach" checked>Приложить заказ из&nbsp;конструктора</label>
+<button class="btn gold" type="submit">Уточнить дату в&nbsp;ВК <svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></button>
+<p class="hint">Бронь действует после подтверждения кондитером.</p>
+</form>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#home"><svg viewBox="0 0 52 52" fill="none" stroke="#E3A05D" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1" xmlns="http://www.w3.org/2000/svg"><path d="M4 26 32 13c6 .2 13 5 15 12v15L4 46Zm0 0 43-1M4 33l43-2M4 40l43-4M7 26v3c0 3 4 3 4 0v-3m18 0v5c0 4 5 4 5 0v-5"/><circle cx="27" cy="12" r="5.5" fill="#1E1512"/><path d="M27 8q1-6 8-6M13 10v6m-3-3h6m25-6v4m-2-2h4"/></svg><span>Кусочек радости<small>Красноярск</small></span></a><a href="https://vk.ru/kusochek_radosti_krsk" rel="noopener" target="_blank">ВКонтакте</a><a href="#home">Наверх <svg class="icon i-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></footer>
+<dialog id="message" aria-labelledby="dialog-title" data-lenis-prevent>
+<button class="close round" aria-label="Закрыть"><svg class="icon i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button>
+<h3 id="dialog-title">Сообщение для кондитера</h3>
+<p>Скопируйте текст и&nbsp;вставьте его в&nbsp;диалог с&nbsp;мастерской. Можете добавить свои пожелания.</p>
+<textarea aria-label="Текст сообщения" rows="8" maxlength="4000"></textarea>
+<button id="copy" class="btn outline">Скопировать текст</button>
+<a href="https://vk.me/kusochek_radosti_krsk" target="_blank" rel="noopener" class="btn gold"><svg class="icon i-vk" aria-hidden="true"><use href="#i-vk"/></svg> Открыть сообщения ВК <svg class="icon i-up" aria-hidden="true"><use href="#i-up"/></svg></a>
+<div role="status" id="copy-state"></div>
+</dialog>
+</body></html>
